@@ -1,0 +1,47 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Samples/Deep Space 8K Starter Kit/1.0.0/Examples/Scenes/00_StartHere.unity
+    guid: f297d84203f1a32459693d15b8615e72
+  - enabled: 1
+    path: Assets/Samples/Deep Space 8K Starter Kit/1.0.0/Examples/Scenes/01_WallFloorIdentity.unity
+    guid: ccdea51e399e8ea47aaf28d940c1464e
+  - enabled: 1
+    path: Assets/Samples/Deep Space 8K Starter Kit/1.0.0/Examples/Scenes/02_CoordinatesAndCalibration.unity
+    guid: 09fb9d3c961a503499d39c7096983a77
+  - enabled: 1
+    path: Assets/Samples/Deep Space 8K Starter Kit/1.0.0/Examples/Scenes/03_FollowDots.unity
+    guid: f470c71edfa32a846bd79911070879b2
+  - enabled: 1
+    path: Assets/Samples/Deep Space 8K Starter Kit/1.0.0/Examples/Scenes/04_DataInspector.unity
+    guid: ae407d06b9daced43bb187da10d22ecf
+  - enabled: 1
+    path: Assets/Samples/Deep Space 8K Starter Kit/1.0.0/Examples/Scenes/05_Zones.unity
+    guid: e982e92ba27b84b45b8f53acd07d7a8b
+  - enabled: 1
+    path: Assets/Samples/Deep Space 8K Starter Kit/1.0.0/Examples/Scenes/06_AcrossTheSeam.unity
+    guid: fb85418e38963004397592869bf19f2c
+  - enabled: 1
+    path: Assets/Samples/Deep Space 8K Starter Kit/1.0.0/Examples/Scenes/07_Connections.unity
+    guid: 0177d09b7ea7f5145a7ee13464541312
+  - enabled: 1
+    path: Assets/Samples/Deep Space 8K Starter Kit/1.0.0/Examples/Scenes/08_WallMirror.unity
+    guid: 5f42e144418279442a83dfcef3668edd
+  - enabled: 1
+    path: Assets/Samples/Deep Space 8K Starter Kit/1.0.0/Examples/Scenes/09_TrailsAndSparks.unity
+    guid: 4873e5f71b28ffb43ad5826ba45c979c
+  - enabled: 1
+    path: Assets/Samples/Deep Space 8K Starter Kit/1.0.0/Examples/Scenes/10_FallingBalls.unity
+    guid: 08a8fddabeac33f4299c4eb3f70aac90
+  - enabled: 1
+    path: Assets/Samples/Deep Space 8K Starter Kit/1.0.0/Examples/Scenes/11_Unity3DShowcase.unity
+    guid: c4dd362991a0f78489c1f65327caa4e1
+  - enabled: 1
+    path: Assets/Samples/Deep Space 8K Starter Kit/1.0.0/Examples/Scenes/EmptyProject.unity
+    guid: e358badf0baddad439f84a295f5e227a
+  m_configObjects: {}

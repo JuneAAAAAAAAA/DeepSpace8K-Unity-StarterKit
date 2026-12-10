@@ -1,0 +1,14 @@
+{
+    "name": "DeepSpaceKit.Tests.PlayMode",
+    "rootNamespace": "DeepSpaceKit.Tests",
+    "references": ["DeepSpaceKit.Runtime", "DeepSpaceKit.Examples", "DeepSpaceKit.Editor", "UnityEngine.TestRunner", "UnityEditor.TestRunner"],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": true,
+    "precompiledReferences": ["nunit.framework.dll"],
+    "autoReferenced": false,
+    "defineConstraints": ["UNITY_INCLUDE_TESTS"],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

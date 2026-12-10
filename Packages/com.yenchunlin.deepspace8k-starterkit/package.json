@@ -1,0 +1,35 @@
+{
+  "name": "com.yenchunlin.deepspace8k-starterkit",
+  "version": "1.0.0",
+  "displayName": "Deep Space 8K Starter Kit",
+  "description": "Unity toolkit for the Deep Space 8K (Ars Electronica Center, Linz): a camera rig for the wall and floor projections, TUIO people tracking in metres, a simulator, build and venue tools, a data panel and a TUIO test sender. The \"Examples\" sample contains 11 examples, the \"00 Start Here\" menu and an empty scene.",
+  "unity": "2022.3",
+  "license": "MIT",
+  "documentationUrl": "https://github.com/JuneAAAAAAAAA/DeepSpace8K-Unity-StarterKit#readme",
+  "author": {
+    "name": "Yenchun Lin"
+  },
+  "keywords": [
+    "deep space",
+    "ars electronica",
+    "tuio",
+    "projection",
+    "tracking",
+    "teaching"
+  ],
+  "dependencies": {
+    "com.unity.ugui": "1.0.0",
+    "com.unity.modules.audio": "1.0.0",
+    "com.unity.modules.imgui": "1.0.0",
+    "com.unity.modules.jsonserialize": "1.0.0",
+    "com.unity.modules.particlesystem": "1.0.0",
+    "com.unity.modules.physics": "1.0.0"
+  },
+  "samples": [
+    {
+      "displayName": "Examples",
+      "description": "11 examples for the wall and the floor, the \"00 Start Here\" menu and the empty scene \"Empty Project\".",
+      "path": "Samples~/Examples"
+    }
+  ]
+}

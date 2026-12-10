@@ -1,0 +1,33 @@
+{
+  "showDebugUi": 1,
+  "wallCameraDisplayIndex": 0,
+  "floorCameraDisplayIndex": 1,
+  "tuioPort": 3333,
+  "noCursor": 1,
+
+  "displayLayout": "auto",
+  "fullscreen": 1,
+
+  "floorWidthMeters": 16.0,
+  "floorDepthMeters": 9.0,
+  "wallWidthMeters": 16.0,
+  "wallHeightMeters": 9.0,
+
+  "flipX": 0,
+  "flipY": 0,
+  "scaleX": 1.0,
+  "scaleY": 1.0,
+  "offsetXMeters": 0.0,
+  "offsetYMeters": 0.0,
+
+  "staleTimeoutSeconds": 3.0,
+  "smoothingSeconds": 0.1,
+  "maxParticipants": 0,
+  "statusLogSeconds": 0,
+
+  "simulatorInBuild": 0,
+
+  "showPersonTags": 1,
+
+  "technicianKeys": 1
+}

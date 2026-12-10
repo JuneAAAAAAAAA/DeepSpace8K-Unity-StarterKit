@@ -1,0 +1,14 @@
+{
+    "name": "DeepSpaceKit.Tests.Editor",
+    "rootNamespace": "DeepSpaceKit.Tests",
+    "references": ["DeepSpaceKit.Runtime", "DeepSpaceKit.Editor", "DeepSpaceKit.Examples", "UnityEngine.TestRunner", "UnityEditor.TestRunner"],
+    "includePlatforms": ["Editor"],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": true,
+    "precompiledReferences": ["nunit.framework.dll"],
+    "autoReferenced": false,
+    "defineConstraints": ["UNITY_INCLUDE_TESTS"],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
